@@ -1,0 +1,151 @@
+Data,Vendedor,Produto,Categoria,Canal,Região,Quantidade,Preço_Unitário,Receita_Total
+2025-04-13 00:00:00,Eduardo,Curso SQL,SQL,Instagram,Norte,5,"133,45","667,25"
+2025-06-29 00:00:00,Ana,Curso Python,Python,Instagram,Norte,2,"139,65","279,3"
+2025-04-03 00:00:00,Eduardo,Curso Power BI,Power BI,Anúncios,Norte,5,197,985
+2025-01-15 00:00:00,Daniela,Curso Power BI,Power BI,Orgânico,Centro-Oeste,2,"167,45","334,9"
+2025-04-17 00:00:00,Daniela,Curso SQL,SQL,Orgânico,Nordeste,5,"149,15","745,75"
+2025-03-13 00:00:00,Daniela,Curso SQL,SQL,Anúncios,Sul,3,"133,45","400,35"
+2025-01-21 00:00:00,Daniela,Combo Analytics 4+,Combo,Indicação,Centro-Oeste,3,297,891
+2025-04-13 00:00:00,Daniela,Combo Analytics 4+,Combo,Orgânico,Centro-Oeste,3,"267,3","801,9"
+2025-05-02 00:00:00,Carlos,Curso Python,Python,Instagram,Centro-Oeste,3,147,441
+2025-03-16 00:00:00,Bruno,Curso SQL,SQL,Instagram,Centro-Oeste,1,157,157
+2025-03-29 00:00:00,Daniela,Curso Power BI,Power BI,YouTube,Centro-Oeste,3,197,591
+2025-04-27 00:00:00,Ana,Combo Analytics 4+,Combo,Orgânico,Sudeste,4,297,1188
+2025-04-10 00:00:00,Ana,Combo Analytics 4+,Combo,Indicação,Sul,4,"267,3","1069,2"
+2025-04-14 00:00:00,Ana,Curso Power BI,Power BI,Anúncios,Centro-Oeste,1,"177,3","177,3"
+2025-06-01 00:00:00,Ana,Combo Analytics 4+,Combo,Anúncios,Sul,3,"252,45","757,35"
+2025-05-11 00:00:00,Carlos,Curso Python,Python,Indicação,Sudeste,3,"139,65","418,95"
+2025-05-30 00:00:00,Ana,Curso SQL,SQL,YouTube,Sudeste,3,"141,3","423,9"
+2025-02-22 00:00:00,Daniela,Curso Power BI,Power BI,Anúncios,Sul,5,"177,3","886,5"
+2025-01-02 00:00:00,Eduardo,Curso SQL,SQL,Orgânico,Norte,2,"149,15","298,3"
+2025-03-29 00:00:00,Ana,Combo Analytics 4+,Combo,YouTube,Nordeste,5,"267,3","1336,5"
+2025-06-07 00:00:00,Carlos,Combo Analytics 4+,Combo,Orgânico,Norte,2,297,594
+2025-02-07 00:00:00,Carlos,Curso Power BI,Power BI,Instagram,Norte,3,197,591
+2025-05-10 00:00:00,Ana,Curso Python,Python,YouTube,Norte,3,"139,65","418,95"
+2025-01-21 00:00:00,Eduardo,Curso Excel,Excel,Anúncios,Centro-Oeste,5,"82,45","412,25"
+2025-06-10 00:00:00,Ana,Curso Power BI,Power BI,YouTube,Sudeste,5,"167,45","837,25"
+2025-02-27 00:00:00,Carlos,Curso Excel,Excel,YouTube,Norte,2,"92,15","184,3"
+2025-01-22 00:00:00,Bruno,Curso Excel,Excel,YouTube,Sudeste,4,"92,15","368,6"
+2025-03-30 00:00:00,Daniela,Curso Python,Python,YouTube,Sul,2,147,294
+2025-02-18 00:00:00,Carlos,Curso Excel,Excel,Orgânico,Nordeste,5,"82,45","412,25"
+2025-02-28 00:00:00,Ana,Curso Excel,Excel,Instagram,Sul,5,"87,3","436,5"
+2025-06-19 00:00:00,Daniela,Curso Python,Python,Indicação,Sul,1,147,147
+2025-01-15 00:00:00,Ana,Curso Excel,Excel,YouTube,Centro-Oeste,5,"92,15","460,75"
+2025-06-24 00:00:00,Ana,Curso Excel,Excel,Anúncios,Nordeste,1,"82,45","82,45"
+2025-02-20 00:00:00,Bruno,Curso Excel,Excel,YouTube,Sul,4,"87,3","349,2"
+2025-04-18 00:00:00,Daniela,Curso Power BI,Power BI,Anúncios,Sul,2,"177,3","354,6"
+2025-02-24 00:00:00,Daniela,Curso Power BI,Power BI,Orgânico,Nordeste,2,197,394
+2025-03-05 00:00:00,Bruno,Curso Power BI,Power BI,Anúncios,Nordeste,1,"167,45","167,45"
+2025-05-11 00:00:00,Carlos,Curso Python,Python,Indicação,Sul,2,"124,95","249,9"
+2025-02-20 00:00:00,Ana,Combo Analytics 4+,Combo,Instagram,Nordeste,5,"282,15","1410,75"
+2025-05-15 00:00:00,Eduardo,Curso Excel,Excel,Anúncios,Sul,3,"82,45","247,35"
+2025-01-21 00:00:00,Ana,Curso Excel,Excel,Anúncios,Sul,1,"82,45","82,45"
+2025-03-14 00:00:00,Ana,Curso Python,Python,Instagram,Centro-Oeste,2,147,294
+2025-06-16 00:00:00,Carlos,Curso Excel,Excel,Indicação,Norte,1,"82,45","82,45"
+2025-01-18 00:00:00,Ana,Curso Power BI,Power BI,YouTube,Sul,1,"177,3","177,3"
+2025-05-12 00:00:00,Bruno,Combo Analytics 4+,Combo,Anúncios,Sudeste,3,297,891
+2025-03-30 00:00:00,Bruno,Curso SQL,SQL,Instagram,Norte,5,157,785
+2025-03-01 00:00:00,Daniela,Curso Excel,Excel,Orgânico,Norte,1,"92,15","92,15"
+2025-01-14 00:00:00,Eduardo,Curso Power BI,Power BI,Instagram,Norte,2,"167,45","334,9"
+2025-01-09 00:00:00,Ana,Curso SQL,SQL,Orgânico,Centro-Oeste,4,"149,15","596,6"
+2025-03-31 00:00:00,Ana,Combo Analytics 4+,Combo,Indicação,Sul,1,"267,3","267,3"
+2025-02-22 00:00:00,Carlos,Curso SQL,SQL,YouTube,Centro-Oeste,1,157,157
+2025-05-10 00:00:00,Bruno,Curso Power BI,Power BI,Instagram,Sul,3,197,591
+2025-03-25 00:00:00,Eduardo,Curso SQL,SQL,Anúncios,Centro-Oeste,5,157,785
+2025-04-02 00:00:00,Daniela,Curso Python,Python,Indicação,Centro-Oeste,4,"132,3","529,2"
+2025-04-21 00:00:00,Bruno,Curso SQL,SQL,Instagram,Sudeste,2,"141,3","282,6"
+2025-06-21 00:00:00,Daniela,Curso Excel,Excel,Anúncios,Centro-Oeste,4,"92,15","368,6"
+2025-01-08 00:00:00,Carlos,Curso Excel,Excel,Instagram,Nordeste,2,"92,15","184,3"
+2025-06-24 00:00:00,Carlos,Curso Python,Python,Orgânico,Sudeste,5,"139,65","698,25"
+2025-02-04 00:00:00,Ana,Curso Power BI,Power BI,Instagram,Centro-Oeste,2,"167,45","334,9"
+2025-03-22 00:00:00,Eduardo,Curso Excel,Excel,Instagram,Norte,3,97,291
+2025-06-13 00:00:00,Daniela,Combo Analytics 4+,Combo,Instagram,Nordeste,3,297,891
+2025-02-19 00:00:00,Bruno,Curso Excel,Excel,Indicação,Nordeste,3,"92,15","276,45"
+2025-04-14 00:00:00,Carlos,Curso Excel,Excel,Instagram,Nordeste,3,97,291
+2025-05-12 00:00:00,Ana,Curso Power BI,Power BI,Anúncios,Sudeste,4,"187,15","748,6"
+2025-01-02 00:00:00,Ana,Curso SQL,SQL,Orgânico,Centro-Oeste,5,"133,45","667,25"
+2025-05-14 00:00:00,Daniela,Curso Excel,Excel,Orgânico,Centro-Oeste,2,"82,45","164,9"
+2025-02-23 00:00:00,Carlos,Curso Python,Python,Instagram,Norte,2,"132,3","264,6"
+2025-04-16 00:00:00,Eduardo,Curso SQL,SQL,Indicação,Norte,3,"133,45","400,35"
+2025-01-04 00:00:00,Carlos,Combo Analytics 4+,Combo,Indicação,Nordeste,3,"282,15","846,45"
+2025-02-23 00:00:00,Daniela,Curso Power BI,Power BI,Anúncios,Norte,1,"167,45","167,45"
+2025-05-26 00:00:00,Daniela,Combo Analytics 4+,Combo,Instagram,Sudeste,5,"267,3","1336,5"
+2025-02-13 00:00:00,Carlos,Curso SQL,SQL,Orgânico,Centro-Oeste,4,157,628
+2025-06-11 00:00:00,Daniela,Curso SQL,SQL,Indicação,Nordeste,2,"149,15","298,3"
+2025-01-14 00:00:00,Carlos,Curso SQL,SQL,Instagram,Norte,1,157,157
+2025-04-05 00:00:00,Bruno,Combo Analytics 4+,Combo,Indicação,Sudeste,1,"267,3","267,3"
+2025-02-17 00:00:00,Carlos,Curso SQL,SQL,Indicação,Sudeste,2,"141,3","282,6"
+2025-01-15 00:00:00,Carlos,Combo Analytics 4+,Combo,Orgânico,Norte,4,"267,3","1069,2"
+2025-02-09 00:00:00,Daniela,Curso SQL,SQL,YouTube,Centro-Oeste,1,157,157
+2025-03-23 00:00:00,Daniela,Curso Python,Python,Anúncios,Norte,1,147,147
+2025-04-21 00:00:00,Ana,Curso SQL,SQL,Anúncios,Nordeste,5,157,785
+2025-02-22 00:00:00,Ana,Combo Analytics 4+,Combo,Orgânico,Norte,4,297,1188
+2025-01-24 00:00:00,Bruno,Curso Excel,Excel,Indicação,Sudeste,1,"87,3","87,3"
+2025-06-03 00:00:00,Ana,Curso SQL,SQL,Instagram,Norte,4,"141,3","565,2"
+2025-05-04 00:00:00,Carlos,Curso Excel,Excel,Indicação,Centro-Oeste,2,"92,15","184,3"
+2025-02-10 00:00:00,Daniela,Curso Python,Python,Orgânico,Sul,3,"139,65","418,95"
+2025-06-06 00:00:00,Ana,Curso Power BI,Power BI,Anúncios,Norte,1,197,197
+2025-01-15 00:00:00,Ana,Curso Python,Python,Indicação,Centro-Oeste,5,"124,95","624,75"
+2025-02-14 00:00:00,Bruno,Curso SQL,SQL,Anúncios,Centro-Oeste,2,"133,45","266,9"
+2025-03-06 00:00:00,Bruno,Curso Excel,Excel,Instagram,Sudeste,4,"87,3","349,2"
+2025-03-30 00:00:00,Carlos,Curso Excel,Excel,Anúncios,Centro-Oeste,2,"87,3","174,6"
+2025-03-12 00:00:00,Daniela,Combo Analytics 4+,Combo,Anúncios,Centro-Oeste,1,"267,3","267,3"
+2025-01-09 00:00:00,Bruno,Curso Excel,Excel,YouTube,Centro-Oeste,4,"92,15","368,6"
+2025-03-29 00:00:00,Ana,Combo Analytics 4+,Combo,YouTube,Centro-Oeste,3,"282,15","846,45"
+2025-05-09 00:00:00,Daniela,Curso Power BI,Power BI,YouTube,Nordeste,2,"177,3","354,6"
+2025-05-16 00:00:00,Daniela,Curso SQL,SQL,Anúncios,Nordeste,1,"141,3","141,3"
+2025-03-04 00:00:00,Ana,Combo Analytics 4+,Combo,Orgânico,Sudeste,5,"267,3","1336,5"
+2025-05-19 00:00:00,Bruno,Curso Power BI,Power BI,Anúncios,Norte,4,"167,45","669,8"
+2025-03-22 00:00:00,Ana,Curso Excel,Excel,Orgânico,Centro-Oeste,2,"92,15","184,3"
+2025-05-16 00:00:00,Daniela,Curso Excel,Excel,Orgânico,Norte,2,"82,45","164,9"
+2025-06-12 00:00:00,Eduardo,Curso Power BI,Power BI,YouTube,Norte,3,"167,45","502,35"
+2025-06-12 00:00:00,Eduardo,Curso Excel,Excel,Indicação,Sudeste,3,"87,3","261,9"
+2025-02-02 00:00:00,Carlos,Curso Power BI,Power BI,Instagram,Centro-Oeste,5,"177,3","886,5"
+2025-05-03 00:00:00,Ana,Combo Analytics 4+,Combo,YouTube,Centro-Oeste,5,297,1485
+2025-01-05 00:00:00,Ana,Combo Analytics 4+,Combo,YouTube,Sul,1,297,297
+2025-02-10 00:00:00,Carlos,Curso Power BI,Power BI,Indicação,Norte,1,"167,45","167,45"
+2025-01-28 00:00:00,Carlos,Combo Analytics 4+,Combo,Instagram,Norte,5,"282,15","1410,75"
+2025-05-15 00:00:00,Carlos,Combo Analytics 4+,Combo,Anúncios,Nordeste,5,"267,3","1336,5"
+2025-03-13 00:00:00,Daniela,Combo Analytics 4+,Combo,Anúncios,Sul,4,"267,3","1069,2"
+2025-01-12 00:00:00,Ana,Curso Python,Python,YouTube,Nordeste,3,"124,95","374,85"
+2025-06-11 00:00:00,Daniela,Curso SQL,SQL,Instagram,Nordeste,1,157,157
+2025-02-02 00:00:00,Carlos,Curso Excel,Excel,YouTube,Nordeste,3,"92,15","276,45"
+2025-02-17 00:00:00,Ana,Curso Python,Python,Orgânico,Sudeste,3,147,441
+2025-05-31 00:00:00,Daniela,Combo Analytics 4+,Combo,YouTube,Sudeste,5,297,1485
+2025-03-03 00:00:00,Daniela,Curso Power BI,Power BI,YouTube,Nordeste,4,197,788
+2025-02-06 00:00:00,Carlos,Combo Analytics 4+,Combo,Anúncios,Sul,2,297,594
+2025-04-09 00:00:00,Ana,Curso SQL,SQL,Anúncios,Norte,4,"141,3","565,2"
+2025-06-21 00:00:00,Carlos,Combo Analytics 4+,Combo,Anúncios,Sul,4,"267,3","1069,2"
+2025-04-14 00:00:00,Ana,Curso Power BI,Power BI,Orgânico,Centro-Oeste,3,197,591
+2025-02-04 00:00:00,Eduardo,Curso SQL,SQL,Anúncios,Sudeste,4,"149,15","596,6"
+2025-04-11 00:00:00,Bruno,Combo Analytics 4+,Combo,Instagram,Norte,1,"252,45","252,45"
+2025-06-24 00:00:00,Bruno,Curso SQL,SQL,Indicação,Norte,3,"149,15","447,45"
+2025-05-11 00:00:00,Bruno,Curso Excel,Excel,Instagram,Centro-Oeste,1,"92,15","92,15"
+2025-01-01 00:00:00,Carlos,Curso Excel,Excel,Instagram,Centro-Oeste,2,"92,15","184,3"
+2025-01-05 00:00:00,Eduardo,Combo Analytics 4+,Combo,Anúncios,Nordeste,3,297,891
+2025-05-22 00:00:00,Ana,Curso SQL,SQL,Indicação,Sudeste,2,"141,3","282,6"
+2025-04-13 00:00:00,Daniela,Curso Power BI,Power BI,Indicação,Sudeste,3,"187,15","561,45"
+2025-01-27 00:00:00,Ana,Combo Analytics 4+,Combo,Indicação,Sul,5,297,1485
+2025-05-17 00:00:00,Daniela,Curso Excel,Excel,Orgânico,Nordeste,4,"92,15","368,6"
+2025-01-15 00:00:00,Ana,Curso Excel,Excel,Anúncios,Nordeste,5,"92,15","460,75"
+2025-03-31 00:00:00,Eduardo,Combo Analytics 4+,Combo,Indicação,Nordeste,2,297,594
+2025-02-11 00:00:00,Daniela,Curso SQL,SQL,Orgânico,Nordeste,4,"141,3","565,2"
+2025-05-04 00:00:00,Carlos,Curso Excel,Excel,YouTube,Sudeste,3,"87,3","261,9"
+2025-06-28 00:00:00,Ana,Curso SQL,SQL,YouTube,Sudeste,4,"133,45","533,8"
+2025-03-04 00:00:00,Ana,Curso Excel,Excel,Orgânico,Nordeste,1,97,97
+2025-04-06 00:00:00,Daniela,Curso Excel,Excel,Orgânico,Sul,4,"82,45","329,8"
+2025-02-21 00:00:00,Carlos,Curso Python,Python,Anúncios,Norte,1,"124,95","124,95"
+2025-04-06 00:00:00,Carlos,Curso Excel,Excel,Anúncios,Norte,4,"82,45","329,8"
+2025-05-12 00:00:00,Eduardo,Curso Power BI,Power BI,YouTube,Sul,1,"177,3","177,3"
+2025-05-31 00:00:00,Carlos,Combo Analytics 4+,Combo,Indicação,Nordeste,2,297,594
+2025-05-23 00:00:00,Carlos,Combo Analytics 4+,Combo,YouTube,Sudeste,5,"252,45","1262,25"
+2025-06-20 00:00:00,Carlos,Curso SQL,SQL,Indicação,Norte,3,157,471
+2025-01-29 00:00:00,Bruno,Curso Excel,Excel,Indicação,Centro-Oeste,4,97,388
+2025-02-05 00:00:00,Eduardo,Curso Power BI,Power BI,Anúncios,Centro-Oeste,5,"177,3","886,5"
+2025-01-13 00:00:00,Ana,Curso SQL,SQL,Instagram,Sul,3,"133,45","400,35"
+2025-06-09 00:00:00,Daniela,Curso Python,Python,Instagram,Nordeste,3,"124,95","374,85"
+2025-03-12 00:00:00,Ana,Curso SQL,SQL,Orgânico,Norte,1,157,157
+2025-03-27 00:00:00,Eduardo,Curso SQL,SQL,Anúncios,Nordeste,2,"149,15","298,3"
+2025-01-28 00:00:00,Daniela,Curso Excel,Excel,Indicação,Norte,2,"87,3","174,6"
+2025-03-07 00:00:00,Eduardo,Curso Python,Python,Instagram,Sul,5,"132,3","661,5"
+2025-06-19 00:00:00,Carlos,Curso SQL,SQL,Indicação,Sul,2,"141,3","282,6"
